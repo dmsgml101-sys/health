@@ -1,0 +1,6 @@
+{
+  "name": "감염병 예방 학습실",
+  "description": "보건 '감염병 예방' 단원 차시별 개념·시뮬레이션·퀴즈·정리 태블릿 학습 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
